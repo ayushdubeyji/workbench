@@ -15,7 +15,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link href="/style.css?v=scifi_hud_v3" rel="stylesheet"/>
 <link href="/static/style.css?v=scifi_hud_v3" rel="stylesheet"/>
-<link rel="stylesheet" href="/static/buy_now_bubble.css"/>
 <script>
   (function() {
     try {
@@ -286,7 +285,7 @@
        ========================================================================= -->
 <div class="workbench-layout"><div class="sidebar"><div class="
 sidebar-nav-item active" data-target="dashboard"><img src="/static/assets/icons8/icons/dashboard_Qavl6FF79LJM.png" width="18" height="18" style="vertical-align:middle; margin-right:8px;"> Dashboard &amp; Overview</div><div class="
-sidebar-nav-item" data-target="ai-chat"><img src="/static/assets/icons8/icons/robot_cMi3MgUvbjxS.png" width="18" height="18" style="vertical-align:middle; margin-right:8px;"> AI Chat &amp; Copilot</div><div class="
+sidebar-nav-item" data-target="ai-chat"><i data-lucide="bot" style="width:18px; height:18px; vertical-align:middle; margin-right:8px; color:#00f0ff; display:inline-block;"></i> AI Chat &amp; Copilot</div><div class="
 sidebar-nav-item" data-target="projects"><img src="/static/assets/icons8/icons/microchip_mepX636gAP3u.png" width="18" height="18" style="vertical-align:middle; margin-right:8px;"> Projects &amp; Builds</div><div class="
 sidebar-nav-item" data-target="tasks"><img src="/static/assets/icons8/icons/check-mark_70yRC8npwT3d.png" width="18" height="18" style="vertical-align:middle; margin-right:8px;"> Task Planner</div><div class="
 sidebar-nav-item" data-target="inventory"><img src="/static/assets/icons8/icons/toolbox_2sWu6PtiXHWx.png" width="18" height="18" style="vertical-align:middle; margin-right:8px;"> Parts Inventory</div><div class="
@@ -527,33 +526,16 @@ section-panel active" data-section="dashboard">
   </div>
 
 
-  <!-- Flagship Autonomous Rover Reading Suite Feature Banner -->
-  <a href="/rover" class="flagship-rover-banner" style="display: flex; align-items: center; justify-content: space-between; gap: 14px; background: linear-gradient(135deg, rgba(0, 242, 254, 0.08) 0%, rgba(13, 21, 39, 0.75) 100%); border: 1px solid rgba(0, 242, 254, 0.35); border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; text-decoration: none; color: inherit; transition: all 0.2s ease;">
-    <div style="display: flex; align-items: center; gap: 14px;">
-      <div style="width: 44px; height: 44px; border-radius: 8px; overflow: hidden; background: #080c14; border: 1px solid rgba(0, 242, 254, 0.3); flex-shrink: 0;">
-        <img src="/static/rover/assets/optimized/images/IMG20261013221004.webp" alt="Autonomous Rover" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
-      </div>
-      <div>
-        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-          <span style="font-size: 11px; font-weight: 700; color: #00f2fe; background: rgba(0, 242, 254, 0.12); border: 1px solid rgba(0, 242, 254, 0.3); border-radius: 12px; padding: 1px 8px;">FLAGSHIP MONOGRAPH</span>
-          <span style="font-size: 11px; color: #00ff87; background: rgba(0, 255, 135, 0.1); border: 1px solid rgba(0, 255, 135, 0.25); border-radius: 12px; padding: 1px 8px;">3 READING FORMATS</span>
-        </div>
-        <h4 style="margin: 4px 0 2px; font-size: 14px; font-weight: 700; color: #f1f5f9;">The Symmetry of Motion: Mecanum Kinematics &amp; Bilateral Evolution</h4>
-        <div style="font-size: 12px; color: #94a3b8;">500w Short Wrapup &bull; Full Visual Article &bull; 100-Page Book in 10 Navigable Chunks</div>
-      </div>
-    </div>
-    <div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #00f2fe; white-space: nowrap;">
-      <span>Read Now</span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
-    </div>
-  </a>
-
-  <div class="home-articles-grid">
+<div class="home-articles-grid">
     <!-- Article 1: Co-evolution Grand Design -->
     <a href="/blog?bio=1" class="home-article-card" title="Read 150M Years of Insect-Flower Co-Evolution">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_flower_insect_coevolution.jpg" alt="Co-evolution" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #10b981; border-color: rgba(16, 185, 129, 0.35);">Biomimicry • 01</span>
@@ -582,8 +564,13 @@ section-panel active" data-section="dashboard">
     <!-- Article 2: IIT Biomimicry & Robotics -->
     <a href="/blog?bio=2" class="home-article-card" title="Read IIT Biomimicry: Adapting Nature to Robotics">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_biomimetic_robotics.jpg" alt="IIT Bio-Robotics" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+            <rect x="9" y="9" width="6" height="6"></rect>
+            <line x1="9" y1="1" x2="9" y2="4"></line>
+            <line x1="15" y1="1" x2="15" y2="4"></line>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.35);">Biomimicry • 02</span>
@@ -613,8 +600,10 @@ section-panel active" data-section="dashboard">
     <!-- Article 3: Cyborg Insect Micro-Robotics -->
     <a href="/blog?bio=3" class="home-article-card" title="Read The Cyborg Insect: Neuromuscular Interfaces">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_cyborg_insect.jpg" alt="Cyborg Insect" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(192, 132, 252, 0.12); border-color: rgba(192, 132, 252, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #c084fc; border-color: rgba(168, 85, 247, 0.35);">Biomimicry • 03</span>
@@ -641,8 +630,12 @@ section-panel active" data-section="dashboard">
     <!-- Article 4: Cosmic Loom -->
     <a href="/blog?essay=1" class="home-article-card" title="Read The Cosmic Loom: Silicon & Spacetime">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_cosmic_heaven.jpg" alt="Cosmic Loom" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #38bdf8; border-color: rgba(56, 189, 248, 0.35);">Cosmic • 01</span>
@@ -671,8 +664,10 @@ section-panel active" data-section="dashboard">
     <!-- Article 5: Portals, Plumbuses & Solder Smoke -->
     <a href="/blog?essay=2" class="home-article-card" title="Read Portals, Plumbuses, and Solder Smoke">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_multiverse_portal.jpg" alt="Physical AI" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(244, 63, 94, 0.12); border-color: rgba(244, 63, 94, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #f43f5e; border-color: rgba(244, 63, 94, 0.35);">Cosmic • 02</span>
@@ -699,8 +694,10 @@ section-panel active" data-section="dashboard">
     <!-- Article 6: The Whispering Silicon -->
     <a href="/blog?essay=3" class="home-article-card" title="Read The Whispering Silicon: What ESP32 Hears">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_whispering_silicon.jpg" alt="Audio DSP" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(0, 240, 255, 0.12); border-color: rgba(0, 240, 255, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"></path>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #06b6d4; border-color: rgba(6, 182, 212, 0.35);">Cosmic • 03</span>
@@ -731,8 +728,18 @@ section-panel active" data-section="dashboard">
     <!-- Article 7: Architecting Technological Heaven -->
     <a href="/blog?essay=4" class="home-article-card" title="Read Architecting Technological Heaven">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_tech_heaven.jpg" alt="Dyson Swarm" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(168, 85, 247, 0.12); border-color: rgba(168, 85, 247, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #a855f7; border-color: rgba(168, 85, 247, 0.35);">Cosmic • 04</span>
@@ -767,8 +774,14 @@ section-panel active" data-section="dashboard">
     <!-- Article 8: When Webs Intersect: The Great Handshake -->
     <a href="/blog?essay=5" class="home-article-card" title="Read When Webs Intersect: The Great Handshake">
       <div class="home-article-top">
-        <div class="home-article-thumb-mini">
-          <img src="/static/thumb_cosmic_handshake.jpg" alt="Interstellar Mesh" class="home-article-mini-img" loading="lazy" width="44" height="44" />
+        <div class="home-article-thumb-mini" style="background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.35);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
         </div>
         <div class="home-article-tags-wrap">
           <span class="home-article-badge" style="color: #6366f1; border-color: rgba(99, 102, 241, 0.35);">Cosmic • 05</span>
@@ -800,7 +813,7 @@ section-panel active" data-section="dashboard">
   <!-- Symmetrical 2-Column Dashboard Tool Grid -->
   <div class="dashboard-cards-grid">
     <!-- 2.8" SPI TFT Display Mirror temporarily removed until hooked up --><div class="card" style="margin-top: 20px;">
-<div class="card-title" style="display: flex; justify-content: space-between; align-items: center;">
+<div class="card-title" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
 <span class="card-title-text">
 <svg class="card-title-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
 <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
@@ -1900,8 +1913,8 @@ section-panel" data-section="optimizer"><div class="card token-optimizer-card" s
 </div>
 <script>
     let chatSessionId = 'wb_session_' + Math.floor(Math.random() * 100000);
-    let mediaRecorder = null;
-    let audioChunks = [];
+    let dockVoiceRecorder = null;
+    let dockAudioChunks = [];
     let isVoiceRecording = false;
 
     function toggleChat() {
@@ -1998,18 +2011,18 @@ section-panel" data-section="optimizer"><div class="card token-optimizer-card" s
       
       try {
         const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-        mediaRecorder = new MediaRecorder(stream);
-        audioChunks = [];
-        mediaRecorder.ondataavailable = e => { if (e.data.size > 0) audioChunks.push(e.data); };
+        dockVoiceRecorder = new MediaRecorder(stream);
+        dockAudioChunks = [];
+        dockVoiceRecorder.ondataavailable = e => { if (e.data.size > 0) dockAudioChunks.push(e.data); };
         
-        mediaRecorder.onstart = () => {
+        dockVoiceRecorder.onstart = () => {
           isVoiceRecording = true;
           if (btn) btn.classList.add('recording');
           if (badge) badge.textContent = 'REC...';
           if (ripple) ripple.classList.add('active');
         };
 
-        mediaRecorder.start();
+        dockVoiceRecorder.start();
       } catch(e) {
         console.error("Mic access error:", e);
         alert("Microphone access required for voice copilot.");
@@ -2021,14 +2034,14 @@ section-panel" data-section="optimizer"><div class="card token-optimizer-card" s
       const badge = document.getElementById('voice-dock-badge');
       const ripple = document.getElementById('voice-ripple-ring');
       
-      if (!mediaRecorder || !isVoiceRecording) return;
+      if (!dockVoiceRecorder || !isVoiceRecording) return;
       isVoiceRecording = false;
       if (btn) btn.classList.remove('recording');
       if (badge) badge.textContent = 'VOICE';
       if (ripple) ripple.classList.remove('active');
       
-      mediaRecorder.onstop = async () => {
-        const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+      dockVoiceRecorder.onstop = async () => {
+        const audioBlob = new Blob(dockAudioChunks, { type: 'audio/webm' });
         const formData = new FormData();
         formData.append('file', audioBlob, 'voice.webm');
         formData.append('session_id', chatSessionId);
@@ -2092,8 +2105,62 @@ section-panel" data-section="optimizer"><div class="card token-optimizer-card" s
       }
     });
   </script>
-  <script src="/static/buy_now_bubble.js" defer></script>
   <script src="/static/reading_slider.js"></script>
   <script src="/static/bento_animations.js"></script>
+
+  <script>
+  // Unified Sidebar Tab & Section Navigation Controller
+  (function initSidebarTabNavigation() {
+    const navItems = document.querySelectorAll('.sidebar-nav-item[data-target]');
+    const panels = document.querySelectorAll('.section-panel[data-section]');
+    if (!navItems.length || !panels.length) return;
+
+    function switchTab(targetId) {
+      if (!targetId) return;
+      navItems.forEach(item => {
+        if (item.getAttribute('data-target') === targetId) {
+          item.classList.add('active');
+        } else {
+          item.classList.remove('active');
+        }
+      });
+
+      panels.forEach(panel => {
+        if (panel.getAttribute('data-section') === targetId) {
+          panel.classList.add('active');
+        } else {
+          panel.classList.remove('active');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => {
+        window.dispatchEvent(new Event('resize'));
+      }, 100);
+    }
+
+    navItems.forEach(item => {
+      item.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = item.getAttribute('data-target');
+        if (target) {
+          switchTab(target);
+          if (history.pushState) {
+            history.pushState(null, '', '#' + target);
+          }
+        }
+      });
+    });
+
+    if (window.location.hash) {
+      const hashTarget = window.location.hash.replace('#', '');
+      const valid = Array.from(navItems).some(el => el.getAttribute('data-target') === hashTarget);
+      if (valid) {
+        switchTab(hashTarget);
+      }
+    }
+  })();
+  </script>
 </body>
+
 </html>
