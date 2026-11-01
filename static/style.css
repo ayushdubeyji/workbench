@@ -183,7 +183,6 @@ html {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  overflow-x: hidden;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   box-sizing: border-box;
@@ -206,7 +205,6 @@ body {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  overflow-x: hidden;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -3354,22 +3352,31 @@ body {
 /* Workbench Layout Sidebar */
 .workbench-layout {
   display: flex;
+  align-items: flex-start;
   flex: 1 1 0%;
   min-height: 0;
   height: auto;
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   box-sizing: border-box;
+  position: relative;
 }
 .sidebar {
+  position: sticky;
+  top: 56px;
+  height: calc(100vh - 56px);
   width: 220px;
   min-width: 220px;
   background: rgba(8, 12, 20, 0.95);
   border-right: 1px solid rgba(56, 189, 248, 0.15);
   padding: 16px 0;
   overflow-y: auto;
+  overflow-x: hidden;
   flex-shrink: 0;
+  z-index: 100;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(56, 189, 248, 0.3) transparent;
 }
 .sidebar-nav-item {
   display: flex;

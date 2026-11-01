@@ -16,6 +16,8 @@
 <link href="/style.css?v=scifi_hud_v4" rel="stylesheet"/>
 <link href="/static/style.css?v=scifi_hud_v4" rel="stylesheet"/>
 <link rel="stylesheet" href="/static/buy_now_bubble.css?v=scifi_hud_v4"/>
+<link rel="stylesheet" href="/static/reading_slider.css"/>
+<link rel="stylesheet" href="/static/bento_animations.css"/>
 <link rel="preload" as="video" href="/static/profile-avatar-video.mp4" type="video/mp4"/>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script>
@@ -1016,20 +1018,12 @@
       }
     }
 
-    .projects-grid > .project-card:nth-of-type(2) {
-      grid-column: span 7;
+    .project-card {
+      grid-column: span 6;
     }
 
-    .projects-grid > .project-card:nth-of-type(3) {
-      grid-column: span 5;
-    }
-
-    .projects-grid > .project-card:nth-of-type(4) {
-      grid-column: span 5;
-    }
-
-    .projects-grid > .project-card:nth-of-type(5) {
-      grid-column: span 7;
+    .project-card.featured-project {
+      grid-column: span 12;
     }
 
     .featured-project-media {
@@ -1785,8 +1779,8 @@
     .bio-floating-dock {
       position: fixed;
       bottom: 24px;
-      left: 24px;
-      right: auto;
+      right: 24px;
+      left: auto;
       z-index: 9995;
       display: flex;
       align-items: center;
@@ -2963,8 +2957,8 @@
       }
       .bio-floating-dock {
         bottom: max(16px, env(safe-area-inset-bottom, 16px)) !important;
-        left: 14px !important;
-        right: auto !important;
+        right: 14px !important;
+        left: auto !important;
         gap: 8px !important;
       }
       .bio-dock-voice-btn, .bio-dock-chat-btn {
@@ -5682,11 +5676,13 @@
 
     <!-- Curiosity Card 3: Embodied Physical AI -->
     <div class="curiosity-card" data-aos="fade-up" data-aos-delay="150">
-      <div class="curiosity-anim-wrap">
-        <video loop muted playsinline preload="none" poster="/static/assets/icons8/animated/3d_stickle_robot_assistant_device_with_smilin_poster.png">
-          <source src="/static/assets/icons8/animated/3d_stickle_robot_assistant_device_with_smilin.mp4" type="video/mp4; codecs=hvc1">
-          <source src="/static/assets/icons8/animated/3d_stickle_robot_assistant_device_with_smilin.webm" type="video/webm">
-        </video>
+      <div class="curiosity-anim-wrap" style="background: radial-gradient(circle, rgba(16, 26, 52, 0.9) 0%, rgba(6, 10, 22, 0.98) 100%); border: 1px solid rgba(0, 240, 255, 0.3); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; overflow: hidden; min-height: 120px;">
+        <div style="font-family: monospace; font-size: 0.65rem; color: #00f0ff; letter-spacing: 0.05em; margin-bottom: 4px;">PHYSICAL AI NEURAL BUS</div>
+        <canvas class="harmonic-waveform-canvas" style="height: 60px; width: 100%; display: block;"></canvas>
+        <div style="display: flex; gap: 6px; margin-top: 6px;">
+          <span style="font-family: monospace; font-size: 0.6rem; color: #10b981; background: rgba(16, 185, 129, 0.15); padding: 1px 6px; border-radius: 4px;">ESP32-S3</span>
+          <span style="font-family: monospace; font-size: 0.6rem; color: #00f0ff; background: rgba(0, 240, 255, 0.15); padding: 1px 6px; border-radius: 4px;">240MHz DMA</span>
+        </div>
       </div>
       <div class="curiosity-badge" style="color: #a855f7; border-color: rgba(168, 85, 247, 0.35); background: rgba(168, 85, 247, 0.12);">🤖 Embodied Physical AI</div>
       <h3 class="curiosity-title">Liberating AI from Flat Glass Screens</h3>
@@ -7004,5 +7000,7 @@
   }
 })();
 </script>
+<script src="/static/reading_slider.js"></script>
+<script src="/static/bento_animations.js"></script>
 </body>
 </html>

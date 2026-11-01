@@ -1,0 +1,46 @@
+/* buy_now_bubble.css - Floating interactive Rover Kit / Contact bubble */
+.floating-buy-bubble {
+  position: fixed;
+  bottom: 84px;
+  right: 24px;
+  background: rgba(13, 18, 29, 0.92);
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  box-shadow: 0 8px 32px rgba(0, 240, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 9999px;
+  padding: 8px 18px 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 9999;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+  color: #fff;
+}
+.floating-buy-bubble:hover {
+  transform: translateY(-2px) scale(1.02);
+  border-color: #00f0ff;
+  box-shadow: 0 12px 36px rgba(0, 240, 255, 0.35);
+}
+.floating-buy-bubble .pulse-dot {
+  width: 10px;
+  height: 10px;
+  background: #00f0ff;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #00f0ff;
+  animation: pulse-glow 2s infinite;
+}
+@keyframes pulse-glow {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+.floating-buy-bubble .bubble-label {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #00f0ff;
+}
